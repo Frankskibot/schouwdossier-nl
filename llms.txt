@@ -1,0 +1,37 @@
+# SchouwDossier.nl
+
+> Nederlandse woninginspectie- en opleverrapport-app (PWA) voor begin- en eindinspecties van huurwoningen. Inclusief Bouwkundig Dossier, EP-online (RVO) energielabel, dubbele canvas-handtekening, offline gebruik en directe A4 PDF-export.
+
+Website: https://schouwdossier.nl/
+
+## Doelgroep
+
+- Particuliere verhuurders en vastgoedbeleggers
+- Vastgoedbeheerders, woningcorporaties en verhuurmakelaars
+- Huurders die zelf een begin- of eindinspectie willen vastleggen als bewijsstuk
+
+## Kernfuncties
+
+- **Begin- en eindinspectie**: Gestructureerde check-in (nulmeting) en check-out (vergelijking en herstelpunten).
+- **Bouwkundig Dossier**: Inspectie per kamer (vloeren, wanden, plafonds, ramen, deuren, sanitair, keuken), foto's en conditiescores.
+- **Technische installaties & meterstanden**: Cv-ketel, warmtepomp, meterkast, rookmelders, elektra/gas/water-standen en sleuteloverdracht.
+- **Isolatie & Energielabel (EP-online)**: Officieel energielabel en isolatiegegevens opzoeken via de RVO EP-online koppeling op basis van postcode en huisnummer.
+- **Dubbele canvas-handtekening**: Verhuurder en huurder ondertekenen direct digitaal op het scherm.
+- **Offline-first PWA**: Werkt zonder internetverbinding op iOS, Android en Windows; gegevens worden lokaal opgeslagen.
+- **A4 PDF-opleverrapport**: Overzichtelijk, printklaar en direct te delen opleverrapport in A4-formaat.
+
+## Tarieven
+
+- **Gratis (€ 0)**: Kennismaken en basisinspectie lokaal vastleggen.
+- **Losse inspectie (€ 4,95)**: Eenmalige volledige woninginspectie inclusief A4 PDF-opleverrapport.
+- **Pro (€ 14,95/mnd)**: Onbeperkte woninginspecties en professionele opleverrapporten voor verhuurders en beheerders.
+
+## Veelgestelde vragen
+
+- **Werkt SchouwDossier.nl offline?** Ja, als Progressive Web App (PWA) slaat SchouwDossier.nl inspecties, foto's en handtekeningen lokaal op zodat u ook in kelders of nieuwbouw zonder bereik kunt inspecteren.
+- **Hoe wordt het energielabel opgehaald?** Via een koppeling met EP-online (RVO) op postcode en huisnummer.
+- **Kan zowel de huurder als verhuurder tekenen?** Ja, via de dubbele digitale canvas-handtekening in de app.
+
+## Uitgebreide documentatie
+
+- [Volledige LLM-documentatie (llms-full.txt)](https://schouwdossier.nl/llms-full.txt): Gedetailleerde specificaties, Bouwkundig Dossier-opzet, EP-online koppeling, tarieven en FAQ.
